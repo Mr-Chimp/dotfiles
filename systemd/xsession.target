@@ -1,0 +1,4 @@
+[Unit]
+Description=X11 Session Target
+Documentation=man:systemd.special(7)
+BindsTo=graphical-session.target

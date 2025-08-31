@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Gedit
+Comment=Edit text files
+Exec=gedit %U
+Icon=gedit
+Terminal=false
+Type=Application
+Categories=Utility;TextEditor;
+MimeType=text/plain;
+StartupNotify=true
+

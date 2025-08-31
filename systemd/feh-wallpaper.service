@@ -1,0 +1,14 @@
+[Unit]
+Description=Set random wallpapers per monitor using feh
+After=xsession.target
+Wants=xsession.target
+
+[Service]
+Type=oneshot
+#Environment=DISPLAY=:0
+#Environment=XAUTHORITY=%h/.Xauthority
+ExecStart=/home/richard/.dotfiles/scripts/swap_background.sh
+
+[Install]
+WantedBy=xsession.target
+

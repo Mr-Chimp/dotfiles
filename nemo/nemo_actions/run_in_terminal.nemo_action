@@ -1,0 +1,8 @@
+[Nemo Action]
+Name=Run in Terminal
+Comment=Execute in a new terminal window
+Exec=/home/richard/.dotfiles/nemo/nemo_scripts/run_in_terminal.sh %F
+Terminal=true
+Selection=s
+Extensions=appimage;sh;
+Icon-Name=exec
